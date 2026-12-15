@@ -1,0 +1,6 @@
+{
+  "name": "Tasty Crousty",
+  "description": "Site officiel Tasty Crousty : poulet croustillant, barquettes de riz, tenders et sauces gourmandes en France. Trouvez le restaurant le plus proche et commandez sur Uber Eats.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
